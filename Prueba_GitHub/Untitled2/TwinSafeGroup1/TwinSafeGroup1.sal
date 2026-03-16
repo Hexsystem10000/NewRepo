@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<safetyApplication Crc="1449242825" xmlns:dm0="http://schemas.microsoft.com/VisualStudio/2008/DslTools/Core" dslVersion="1.5.0.0" Id="e1ec0541-c478-4d4a-bb5d-5bf3cba9449e" name="" mapState="false" mapDiag="false" groupOrderId="0" passificationAllowed="false" temporaryDeactivationAllowed="false" permamentDeactivationAllowed="false" xmlid="0" analogFBOutputReplacementValues="Zero" verifyAnalogFBInputsIfStart="false" userFbId="00000000-0000-0000-0000-000000000000" xmlns="http://schemas.microsoft.com/dsltools/SafetyApplicationLanguage">
+  <networks>
+    <safetyApplicationHasNetworks Id="9b7a5255-00f0-4cb8-a4d2-cff6d03bfdac">
+      <Network Id="6752311d-8f02-42f6-8c0d-fef66e33f27c" name="Network1" networkName="Network1" intId="1" networkOrderId="0" />
+    </safetyApplicationHasNetworks>
+  </networks>
+  <twinSAFEGroupAliasPorts>
+    <safetyApplicationHasTwinSAFEGroupAliasPort Id="9c23e89e-4ba1-4958-98c3-bfec33a3ac4d">
+      <twinSAFEGroupAliasPort Id="2b26a35f-b636-41ef-80a5-5bf5c55a3cc7" name="ErrAck" sdsId="0" channelId="0" portName="ErrAck" functionId="0" />
+    </safetyApplicationHasTwinSAFEGroupAliasPort>
+  </twinSAFEGroupAliasPorts>
+  <variables>
+    <safetyApplicationHasVariables Id="ecc652a5-a514-4010-9fec-cc790490f2aa">
+      <variable Id="fd76e52f-5336-406a-a988-4010bb341f9b" name="GroupPort_ErrAck" isLocal="false">
+        <sourceUsages>
+          <variableHasSourceUsages Id="a236c56a-4a6e-4759-893b-9717c3fd8481">
+            <variableUsages Id="c83cc6ee-9dfb-47b2-ac66-d27c7cd0ed5e">
+              <usages>
+                <variableUsagesHasUsages Id="4f07fa07-d569-4cfd-ac67-a972d3ab8253">
+                  <aliasDeviceIoUsage Id="18d27e24-3dc1-4c11-8d2f-e400deb3816d" sdsId="1" channelId="1" functionId="0" />
+                </variableUsagesHasUsages>
+              </usages>
+            </variableUsages>
+          </variableHasSourceUsages>
+        </sourceUsages>
+        <targetUsages>
+          <variableHasTargetUsages Id="38bb0f44-39fb-48a1-9fc1-0e4776d18c3e">
+            <variableUsages Id="6fc90193-7c87-426d-bc58-b7e0b1d31344">
+              <usages>
+                <variableUsagesHasUsages Id="ef81ff72-558c-4fa2-979e-18e3ccb75b23">
+                  <groupPortUsage Id="1f496973-c67b-4773-ae4c-e3bbc32e7c24">
+                    <twinSAFEGroupAliasPort>
+                      <groupPortUsageReferencesTwinSAFEGroupAliasPort Id="ecf2eb97-fa0a-44e4-84f4-ba10b77fd89f">
+                        <twinSAFEGroupAliasPortMoniker name="//ErrAck" />
+                      </groupPortUsageReferencesTwinSAFEGroupAliasPort>
+                    </twinSAFEGroupAliasPort>
+                  </groupPortUsage>
+                </variableUsagesHasUsages>
+              </usages>
+            </variableUsages>
+          </variableHasTargetUsages>
+        </targetUsages>
+      </variable>
+    </safetyApplicationHasVariables>
+  </variables>
+</safetyApplication>
